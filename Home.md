@@ -4,5 +4,5 @@ These guidelines is a derivative of ["Zalando RESTful API and Event Scheme Guide
 
 # Table of Contents
 
-[1. Introduction](https://github.com/europace/public-api-guidelines/wiki/1.-Introduction)
-[2. Principles](https://github.com/europace/public-api-guidelines/wiki/2.-Principles)
+* [1. Introduction](https://github.com/europace/public-api-guidelines/wiki/1.-Introduction)
+* [2. Principles](https://github.com/europace/public-api-guidelines/wiki/2.-Principles)
