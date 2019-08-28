@@ -1,1 +1,3 @@
-Welcome to the public-api-guidelines wiki!
+Welcome to the Europace Public RESTful API Guidelines!
+
+
