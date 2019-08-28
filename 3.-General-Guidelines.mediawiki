@@ -1,3 +1,0 @@
-<h1>3. General Guidelines</h1>
-
-The titles are marked with the corresponding labels: <span class="text-purple">Must:</span>, Must Not:, Should:, Should Not:, May:.
